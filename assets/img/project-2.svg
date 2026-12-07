@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Капитальный ремонт системы отопления общежития">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22303f"/>
+      <stop offset="0.62" stop-color="#141c26"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b5168"/>
+      <stop offset="1" stop-color="#253647"/>
+    </linearGradient>
+    <linearGradient id="win2" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#4f7194"/>
+      <stop offset="1" stop-color="#2a3f55"/>
+    </linearGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow2" cx="0.3" cy="0.12" r="0.68">
+      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky2)"/>
+  <rect width="800" height="600" fill="url(#grid2)"/>
+  <rect width="800" height="600" fill="url(#glow2)"/>
+
+  <rect x="200" y="86" width="400" height="398" fill="url(#wall2)" stroke="#6b87a4" stroke-opacity="0.5"/>
+  <rect x="188" y="70" width="424" height="20" fill="#4a6179"/>
+
+  <g fill="url(#win2)" stroke="#88a3bf" stroke-opacity="0.28">
+    <rect x="226" y="110" width="46" height="46"/><rect x="294" y="110" width="46" height="46"/>
+    <rect x="362" y="110" width="46" height="46"/><rect x="430" y="110" width="46" height="46"/>
+    <rect x="498" y="110" width="46" height="46"/>
+    <rect x="226" y="182" width="46" height="46"/><rect x="294" y="182" width="46" height="46"/>
+    <rect x="362" y="182" width="46" height="46"/><rect x="430" y="182" width="46" height="46"/>
+    <rect x="498" y="182" width="46" height="46"/>
+    <rect x="226" y="254" width="46" height="46"/><rect x="294" y="254" width="46" height="46"/>
+    <rect x="362" y="254" width="46" height="46"/><rect x="430" y="254" width="46" height="46"/>
+    <rect x="498" y="254" width="46" height="46"/>
+    <rect x="226" y="326" width="46" height="46"/><rect x="294" y="326" width="46" height="46"/>
+    <rect x="362" y="326" width="46" height="46"/><rect x="430" y="326" width="46" height="46"/>
+    <rect x="498" y="326" width="46" height="46"/>
+    <rect x="226" y="398" width="46" height="46"/><rect x="294" y="398" width="46" height="46"/>
+    <rect x="430" y="398" width="46" height="46"/><rect x="498" y="398" width="46" height="46"/>
+  </g>
+  <g fill="#ffa04d" fill-opacity="0.55">
+    <rect x="294" y="182" width="46" height="46"/>
+    <rect x="430" y="326" width="46" height="46"/>
+    <rect x="226" y="398" width="46" height="46"/>
+  </g>
+
+  <rect x="356" y="428" width="88" height="56" fill="#15202c" stroke="#88a3bf" stroke-opacity="0.45"/>
+  <path d="M342 428h116v-14H342z" fill="#ff6a1a" fill-opacity="0.9"/>
+
+  <!-- heating main -->
+  <g fill="none" stroke="#ff6a1a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 296h88"/>
+    <path d="M144 296h58v130h158"/>
+    <path d="M600 236h144"/>
+    <path d="M600 236v150h-58"/>
+  </g>
+  <g fill="#ff6a1a">
+    <circle cx="56" cy="296" r="7"/>
+    <circle cx="744" cy="236" r="7"/>
+  </g>
+  <g fill="none" stroke="#ffa04d" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="5 8">
+    <path d="M144 296v130M600 236v150"/>
+  </g>
+
+  <!-- radiator -->
+  <g transform="translate(352 462)" stroke="#ff8a3d" stroke-opacity="0.9" fill="none" stroke-width="2.4">
+    <rect x="0" y="0" width="92" height="30" rx="3"/>
+    <path d="M11 0v30M22 0v30M33 0v30M44 0v30M55 0v30M66 0v30M77 0v30"/>
+  </g>
+
+  <path d="M0 484h800" stroke="#6b87a4" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M0 524h800" stroke="#88a3bf" stroke-opacity="0.3" stroke-dasharray="2 9"/>
+</svg>
