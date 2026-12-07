@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Капитальный ремонт детского сада № 162: новый фасад и окна">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#253444"/>
+      <stop offset="0.6" stop-color="#151d27"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <linearGradient id="wall5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9a488"/>
+      <stop offset="1" stop-color="#8a765c"/>
+    </linearGradient>
+    <linearGradient id="win5" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#7fa6c4"/>
+      <stop offset="1" stop-color="#3c5a73"/>
+    </linearGradient>
+    <linearGradient id="roof5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f5468"/>
+      <stop offset="1" stop-color="#2a3a4a"/>
+    </linearGradient>
+    <pattern id="grid5" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow5" cx="0.5" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky5)"/>
+  <rect width="800" height="600" fill="url(#grid5)"/>
+  <rect width="800" height="600" fill="url(#glow5)"/>
+
+  <!-- деревья -->
+  <g fill="#243244">
+    <path d="M76 470l30-88 30 88z"/>
+    <path d="M72 410l34-84 34 84z" opacity="0.7"/>
+    <path d="M690 470l30-84 30 84z"/>
+    <path d="M686 412l34-80 34 80z" opacity="0.7"/>
+  </g>
+
+  <!-- здание -->
+  <rect x="170" y="250" width="460" height="220" fill="url(#wall5)"/>
+  <path d="M150 254 400 126l250 128z" fill="url(#roof5)"/>
+  <path d="M150 254h500" stroke="#7c93ab" stroke-width="3" stroke-opacity="0.8"/>
+  <g stroke="#000" stroke-opacity="0.06">
+    <path d="M180 250v220M220 250v220M260 250v220M300 250v220M340 250v220M380 250v220M420 250v220M460 250v220M500 250v220M540 250v220M580 250v220M620 250v220"/>
+  </g>
+
+  <!-- новые окна: 2 этажа -->
+  <g fill="url(#win5)" stroke="#e9eef4" stroke-width="3" stroke-opacity="0.85">
+    <rect x="196" y="286" width="66" height="66"/>
+    <rect x="284" y="286" width="66" height="66"/>
+    <rect x="372" y="286" width="66" height="66"/>
+    <rect x="460" y="286" width="66" height="66"/>
+    <rect x="548" y="286" width="66" height="66"/>
+    <rect x="196" y="378" width="66" height="66"/>
+    <rect x="284" y="378" width="66" height="66"/>
+    <rect x="460" y="378" width="66" height="66"/>
+    <rect x="548" y="378" width="66" height="66"/>
+  </g>
+  <g stroke="#e9eef4" stroke-width="2.4" stroke-opacity="0.75">
+    <path d="M229 286v66M196 319h66M317 286v66M284 319h66M405 286v66M372 319h66M493 286v66M460 319h66M581 286v66M548 319h66"/>
+    <path d="M229 378v66M196 411h66M317 378v66M284 411h66M493 378v66M460 411h66M581 378v66M548 411h66"/>
+  </g>
+  <g fill="#ffc46b" fill-opacity="0.32">
+    <rect x="284" y="286" width="66" height="66"/>
+    <rect x="548" y="378" width="66" height="66"/>
+  </g>
+
+  <!-- вход -->
+  <rect x="352" y="378" width="96" height="92" fill="#1a2430" stroke="#e9eef4" stroke-opacity="0.5"/>
+  <path d="M338 378h124v-16H338z" fill="#ff6a1a" fill-opacity="0.92"/>
+  <path d="M368 470v-56h64v56" fill="#0e151d" stroke="#e9eef4" stroke-opacity="0.28"/>
+
+  <!-- площадка -->
+  <g stroke="#a8b8ca" stroke-opacity="0.65" fill="none" stroke-width="3.4">
+    <path d="M640 470v-58M640 412h54M694 412v58"/>
+    <path d="M650 470v-40M684 470v-40"/>
+    <path d="M650 436h34" stroke="#ff8a3d" stroke-opacity="0.9"/>
+  </g>
+  <path d="M96 470h608" stroke="#6b87a4" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M0 512h800" stroke="#88a3bf" stroke-opacity="0.3" stroke-dasharray="2 9"/>
+</svg>
