@@ -1,0 +1,12 @@
+# служебные артефакты
+shots/
+.chrome-*/
+*.log
+
+# собранный архив для хостинга
+site.zip
+
+# системное
+.DS_Store
+Thumbs.db
+desktop.ini
