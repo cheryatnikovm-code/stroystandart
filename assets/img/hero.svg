@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 820" role="img" aria-label="Строящееся школьное здание с башенным краном">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22303f"/>
+      <stop offset="0.55" stop-color="#141c26"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <linearGradient id="glass2" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#4a6d8f"/>
+      <stop offset="1" stop-color="#233648"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c5269"/>
+      <stop offset="1" stop-color="#253444"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c748f"/>
+      <stop offset="1" stop-color="#3a4d63"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.42" cy="0.22" r="0.62">
+      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.55" stop-color="#0a0e13" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a0e13" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="820" fill="url(#sky)"/>
+  <rect width="760" height="820" fill="url(#grid)"/>
+  <rect width="760" height="820" fill="url(#glow)"/>
+
+  <circle cx="470" cy="300" r="250" fill="none" stroke="#ff6a1a" stroke-opacity="0.16"/>
+  <circle cx="470" cy="300" r="185" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-dasharray="3 9"/>
+
+  <!-- crane -->
+  <g stroke="#a8b8ca" stroke-opacity="0.9" fill="none" stroke-width="2.2">
+    <path d="M640 120v550"/>
+    <path d="M654 120v550"/>
+    <path d="M640 120 654 670M654 120 640 670"/>
+    <path d="M640 156h-320"/>
+    <path d="M640 170h-320"/>
+    <path d="M320 156v14M372 156 334 170M424 156 386 170M476 156 438 170M528 156 490 170M580 156 542 170"/>
+    <path d="M640 156h86"/>
+    <path d="M640 170h86"/>
+    <path d="M726 144v42"/>
+    <path d="M372 170v216"/>
+    <path d="M640 120 654 92h-14"/>
+  </g>
+  <rect x="712" y="146" width="28" height="32" fill="#33465c" stroke="#a8b8ca" stroke-opacity="0.8"/>
+  <rect x="622" y="92" width="42" height="28" fill="#243444" stroke="#a8b8ca" stroke-opacity="0.8"/>
+  <g transform="translate(372 386)">
+    <rect x="-13" y="-12" width="26" height="12" fill="#33465c" stroke="#a8b8ca" stroke-width="1.6"/>
+    <path d="M-10 0h20l-10 22z" fill="#ff6a1a"/>
+  </g>
+
+  <!-- building -->
+  <g>
+    <rect x="96" y="316" width="450" height="374" fill="url(#wall)" stroke="#5a7390" stroke-opacity="0.55"/>
+    <rect x="86" y="300" width="470" height="20" fill="url(#roof)"/>
+
+    <g fill="url(#glass2)" stroke="#7d97b3" stroke-opacity="0.35">
+      <rect x="118" y="348" width="58" height="64"/><rect x="200" y="348" width="58" height="64"/>
+      <rect x="282" y="348" width="58" height="64"/><rect x="364" y="348" width="58" height="64"/>
+      <rect x="446" y="348" width="58" height="64"/>
+      <rect x="118" y="450" width="58" height="64"/><rect x="200" y="450" width="58" height="64"/>
+      <rect x="282" y="450" width="58" height="64"/><rect x="364" y="450" width="58" height="64"/>
+      <rect x="446" y="450" width="58" height="64"/>
+      <rect x="118" y="552" width="58" height="64"/><rect x="200" y="552" width="58" height="64"/>
+      <rect x="282" y="552" width="58" height="64"/><rect x="364" y="552" width="58" height="64"/>
+      <rect x="446" y="552" width="58" height="64"/>
+    </g>
+
+    <g fill="#ffa04d" fill-opacity="0.7">
+      <rect x="200" y="348" width="58" height="64"/>
+      <rect x="364" y="450" width="58" height="64"/>
+      <rect x="118" y="552" width="58" height="64"/>
+    </g>
+
+    <!-- entrance -->
+    <rect x="266" y="590" width="110" height="100" fill="#152030" stroke="#7d97b3" stroke-opacity="0.5"/>
+    <path d="M252 590h138v-16H252z" fill="#ff6a1a" fill-opacity="0.9"/>
+    <rect x="302" y="622" width="38" height="68" fill="#0d141c" stroke="#7d97b3" stroke-opacity="0.4"/>
+    <rect x="96" y="664" width="450" height="26" fill="#1c2938"/>
+  </g>
+
+  <!-- scaffolding -->
+  <g stroke="#ff8a3d" stroke-opacity="0.65" stroke-width="1.6" fill="none">
+    <path d="M96 670V400M216 670V400M336 670V400"/>
+    <path d="M96 400h240M96 490h240M96 580h240"/>
+    <path d="M96 445h240M96 535h240M96 625h240" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- ground -->
+  <path d="M0 690h760" stroke="#5a7390" stroke-opacity="0.75" stroke-width="2"/>
+  <g stroke="#7d97b3" stroke-opacity="0.45" stroke-dasharray="2 9">
+    <path d="M30 742h700"/>
+  </g>
+
+  <!-- dimension -->
+  <g stroke="#8fa1b6" stroke-opacity="0.85" fill="none" stroke-width="1">
+    <path d="M96 726h450"/>
+    <path d="M96 718v16M546 718v16"/>
+    <path d="M96 726 106 722M96 726 106 730M546 726 536 722M546 726 536 730"/>
+  </g>
+  <text x="321" y="715" fill="#a9b8c9" font-family="Arial Narrow, Arial, sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">42 000</text>
+
+  <rect width="760" height="820" fill="url(#fade)"/>
+</svg>
