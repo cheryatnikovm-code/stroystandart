@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Капитальный ремонт кровли здания детского сада">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#263443"/>
+      <stop offset="0.6" stop-color="#151d27"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <linearGradient id="wall3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#40566e"/>
+      <stop offset="1" stop-color="#27384b"/>
+    </linearGradient>
+    <linearGradient id="win3" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#557a9c"/>
+      <stop offset="1" stop-color="#2b4157"/>
+    </linearGradient>
+    <linearGradient id="roof3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#d2550d"/>
+    </linearGradient>
+    <pattern id="grid3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow3" cx="0.5" cy="0.08" r="0.72">
+      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky3)"/>
+  <rect width="800" height="600" fill="url(#grid3)"/>
+  <rect width="800" height="600" fill="url(#glow3)"/>
+
+  <!-- trees -->
+  <g fill="#22303f">
+    <path d="M100 474l34-98 34 98z"/>
+    <path d="M96 400l38-96 38 96z" opacity="0.75"/>
+    <path d="M664 474l32-88 32 88z"/>
+    <path d="M660 410l36-84 36 84z" opacity="0.75"/>
+  </g>
+
+  <!-- building -->
+  <rect x="200" y="252" width="400" height="222" fill="url(#wall3)" stroke="#6b87a4" stroke-opacity="0.5"/>
+  <path d="M180 254 400 118l220 136z" fill="url(#roof3)"/>
+  <path d="M180 254h440" stroke="#ffc46b" stroke-width="4" stroke-opacity="0.95"/>
+  <g stroke="#fff" stroke-opacity="0.22">
+    <path d="M240 228 400 128M300 228 420 152M360 228 470 166M420 228 520 186M480 228 570 206"/>
+  </g>
+
+  <g fill="url(#win3)" stroke="#88a3bf" stroke-opacity="0.3">
+    <rect x="228" y="292" width="70" height="70" rx="4"/>
+    <rect x="318" y="292" width="70" height="70" rx="4"/>
+    <rect x="408" y="292" width="70" height="70" rx="4"/>
+    <rect x="498" y="292" width="70" height="70" rx="4"/>
+    <rect x="228" y="384" width="70" height="62" rx="4"/>
+    <rect x="498" y="384" width="70" height="62" rx="4"/>
+  </g>
+  <g fill="#ffb020" fill-opacity="0.55">
+    <rect x="318" y="292" width="70" height="70" rx="4"/>
+    <rect x="498" y="384" width="70" height="62" rx="4"/>
+  </g>
+
+  <rect x="356" y="384" width="88" height="90" fill="#16222f" stroke="#88a3bf" stroke-opacity="0.45"/>
+  <path d="M342 384h116v-14H342z" fill="#ff6a1a" fill-opacity="0.92"/>
+
+  <!-- playground -->
+  <g stroke="#a8b8ca" stroke-opacity="0.6" fill="none" stroke-width="3.4">
+    <path d="M584 474v-50M584 424h60M644 424v50"/>
+    <path d="M596 474v-32M632 474v-32"/>
+    <path d="M596 442h36" stroke="#ff8a3d" stroke-opacity="0.85"/>
+  </g>
+
+  <path d="M0 474h800" stroke="#6b87a4" stroke-width="2" stroke-opacity="0.8"/>
+  <path d="M0 514h800" stroke="#88a3bf" stroke-opacity="0.3" stroke-dasharray="2 9"/>
+</svg>
