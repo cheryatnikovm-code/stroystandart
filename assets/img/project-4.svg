@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Средняя школа № 2 в Кохме: трёхэтажное кирпичное здание после капитального ремонта">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23303f"/>
+      <stop offset="0.6" stop-color="#141c26"/>
+      <stop offset="1" stop-color="#0a0e13"/>
+    </linearGradient>
+    <linearGradient id="brick4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8a58c"/>
+      <stop offset="1" stop-color="#8b7a63"/>
+    </linearGradient>
+    <linearGradient id="win4" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#7ea6c6"/>
+      <stop offset="1" stop-color="#3a5871"/>
+    </linearGradient>
+    <linearGradient id="roof4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#42586d"/>
+      <stop offset="1" stop-color="#2a3a4a"/>
+    </linearGradient>
+    <pattern id="grid4" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow4" cx="0.5" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#ff6a1a" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky4)"/>
+  <rect width="800" height="600" fill="url(#grid4)"/>
+  <rect width="800" height="600" fill="url(#glow4)"/>
+
+  <!-- деревья -->
+  <g fill="#243244">
+    <path d="M70 468l30-86 30 86z"/>
+    <path d="M66 410l34-82 34 82z" opacity="0.72"/>
+    <path d="M700 468l30-82 30 82z"/>
+    <path d="M696 414l34-78 34 78z" opacity="0.72"/>
+  </g>
+
+  <!-- трёхэтажное кирпичное здание -->
+  <rect x="120" y="170" width="560" height="298" fill="url(#brick4)"/>
+  <path d="M108 172h584l-26-42H134z" fill="url(#roof4)"/>
+  <path d="M108 172h584" stroke="#6d8399" stroke-width="3" stroke-opacity="0.8"/>
+
+  <!-- кирпичная фактура -->
+  <g stroke="#000" stroke-opacity="0.07" stroke-width="1">
+    <path d="M120 200h560M120 236h560M120 272h560M120 308h560M120 344h560M120 380h560M120 416h560M120 452h560"/>
+  </g>
+
+  <!-- окна: 3 этажа -->
+  <g fill="url(#win4)" stroke="#e7edf3" stroke-width="2.6" stroke-opacity="0.75">
+    <rect x="146" y="196" width="52" height="52"/><rect x="216" y="196" width="52" height="52"/>
+    <rect x="286" y="196" width="52" height="52"/><rect x="356" y="196" width="52" height="52"/>
+    <rect x="426" y="196" width="52" height="52"/><rect x="496" y="196" width="52" height="52"/>
+    <rect x="566" y="196" width="52" height="52"/>
+
+    <rect x="146" y="284" width="52" height="52"/><rect x="216" y="284" width="52" height="52"/>
+    <rect x="286" y="284" width="52" height="52"/><rect x="356" y="284" width="52" height="52"/>
+    <rect x="426" y="284" width="52" height="52"/><rect x="496" y="284" width="52" height="52"/>
+    <rect x="566" y="284" width="52" height="52"/>
+
+    <rect x="146" y="372" width="52" height="52"/><rect x="216" y="372" width="52" height="52"/>
+    <rect x="566" y="372" width="52" height="52"/>
+  </g>
+  <g stroke="#e7edf3" stroke-width="1.8" stroke-opacity="0.6">
+    <path d="M172 196v52M242 196v52M312 196v52M382 196v52M452 196v52M522 196v52M592 196v52"/>
+    <path d="M172 284v52M242 284v52M312 284v52M382 284v52M452 284v52M522 284v52M592 284v52"/>
+  </g>
+  <g fill="#ffc46b" fill-opacity="0.35">
+    <rect x="216" y="196" width="52" height="52"/>
+    <rect x="496" y="284" width="52" height="52"/>
+    <rect x="146" y="372" width="52" height="52"/>
+  </g>
+
+  <!-- вход с козырьком и ступенями -->
+  <rect x="330" y="372" width="120" height="96" fill="#17222e" stroke="#e7edf3" stroke-opacity="0.45"/>
+  <path d="M312 372h156v-16H312z" fill="#ff6a1a" fill-opacity="0.9"/>
+  <g fill="#0d141c" stroke="#e7edf3" stroke-opacity="0.3">
+    <rect x="348" y="396" width="36" height="72"/>
+    <rect x="396" y="396" width="36" height="72"/>
+  </g>
+  <path d="M312 468h156v8H312z" fill="#cdbba1" opacity="0.35"/>
+  <path d="M300 476h180v8H300z" fill="#cdbba1" opacity="0.25"/>
+
+  <!-- вывеска -->
+  <rect x="352" y="336" width="76" height="20" rx="2" fill="#1b2530" stroke="#ff8a3d" stroke-opacity="0.7"/>
+  <text x="390" y="351" fill="#ffb020" font-family="Arial Narrow, Arial, sans-serif" font-size="12" letter-spacing="1" text-anchor="middle">ШКОЛА № 2</text>
+
+  <path d="M0 468h800" stroke="#6b87a4" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M0 510h800" stroke="#88a3bf" stroke-opacity="0.3" stroke-dasharray="2 9"/>
+</svg>
